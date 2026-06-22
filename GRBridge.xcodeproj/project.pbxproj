@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08FCFC7A23AF3E8C3DE9DA89 /* GRBluetoothClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F07E66E83DA0CE869614E63 /* GRBluetoothClient.swift */; };
+		09E11BD2C8DD08558FFEE65E /* GRDebugLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5F9284D626EC3A3A2A8FED /* GRDebugLogger.swift */; };
+		10E561B08C8C16FFEB703222 /* GRBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7864A40BCBA507858E79AE /* GRBridgeApp.swift */; };
+		21B77099FD9274576F2F62F7 /* BluetoothSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23A7FC0D83B44743EBAD8580 /* BluetoothSectionView.swift */; };
+		39B88E2B2D15E4B2F3625F65 /* WiFiSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D489E603D6F647C0D302A5BC /* WiFiSectionView.swift */; };
+		627159BB1676AD28309B9286 /* StatusHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A458593A58AFE25897F0F151 /* StatusHeaderView.swift */; };
+		6CD6090E40140F25B104E4D2 /* CameraSessionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB85DE77D40E5A633805DAF5 /* CameraSessionModel.swift */; };
+		6F0C7C80BA3B87B105A4CC2A /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBAE226BA2F92E3E9796CCB /* PhotoLibrarySaver.swift */; };
+		76946E8B0DBBED0DB19068D6 /* PhotoGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C4FC91F8DAE2D48A7627C1 /* PhotoGridView.swift */; };
+		8E949755E4BAFB58BF05501D /* GRWiFiConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = C92B73E94C42288214120856 /* GRWiFiConnector.swift */; };
+		BB7D4C7AF4090BB7AEF61FF5 /* GRCameraHTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5498012AD53924C7657024 /* GRCameraHTTPClient.swift */; };
+		CF399492B54CC1D7B1ACFA7A /* CameraModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31B9FA78A9AC76E22CD0D17 /* CameraModels.swift */; };
+		D311BCB265DBC84274EAA754 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0FD3354EC025D734E8884F2 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		23A7FC0D83B44743EBAD8580 /* BluetoothSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothSectionView.swift; sourceTree = "<group>"; };
+		3C5498012AD53924C7657024 /* GRCameraHTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRCameraHTTPClient.swift; sourceTree = "<group>"; };
+		3F07E66E83DA0CE869614E63 /* GRBluetoothClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRBluetoothClient.swift; sourceTree = "<group>"; };
+		4CBAE226BA2F92E3E9796CCB /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaver.swift; sourceTree = "<group>"; };
+		71D89A2D4873C599A55271E0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		73C4FC91F8DAE2D48A7627C1 /* PhotoGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoGridView.swift; sourceTree = "<group>"; };
+		7825FF19344D4BE913EE86B8 /* GRBridge.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GRBridge.entitlements; sourceTree = "<group>"; };
+		7CC6BD5BE18270DE3907D487 /* GRBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GRBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D7864A40BCBA507858E79AE /* GRBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRBridgeApp.swift; sourceTree = "<group>"; };
+		A458593A58AFE25897F0F151 /* StatusHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusHeaderView.swift; sourceTree = "<group>"; };
+		AE5F9284D626EC3A3A2A8FED /* GRDebugLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRDebugLogger.swift; sourceTree = "<group>"; };
+		C31B9FA78A9AC76E22CD0D17 /* CameraModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraModels.swift; sourceTree = "<group>"; };
+		C92B73E94C42288214120856 /* GRWiFiConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRWiFiConnector.swift; sourceTree = "<group>"; };
+		CB85DE77D40E5A633805DAF5 /* CameraSessionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSessionModel.swift; sourceTree = "<group>"; };
+		D489E603D6F647C0D302A5BC /* WiFiSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiSectionView.swift; sourceTree = "<group>"; };
+		F0FD3354EC025D734E8884F2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		57AE356A5BA64CE2BA46824A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				23A7FC0D83B44743EBAD8580 /* BluetoothSectionView.swift */,
+				73C4FC91F8DAE2D48A7627C1 /* PhotoGridView.swift */,
+				A458593A58AFE25897F0F151 /* StatusHeaderView.swift */,
+				D489E603D6F647C0D302A5BC /* WiFiSectionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9F2879450DF88EE5D48B203E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7CC6BD5BE18270DE3907D487 /* GRBridge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C5E974CA77E638FBE86FFEDF /* GRBridge */ = {
+			isa = PBXGroup;
+			children = (
+				CB85DE77D40E5A633805DAF5 /* CameraSessionModel.swift */,
+				F0FD3354EC025D734E8884F2 /* ContentView.swift */,
+				7825FF19344D4BE913EE86B8 /* GRBridge.entitlements */,
+				8D7864A40BCBA507858E79AE /* GRBridgeApp.swift */,
+				71D89A2D4873C599A55271E0 /* Info.plist */,
+				E22633EEB8A62F4F599B0C72 /* Models */,
+				FB0620DF56FEE006FE6D331D /* Services */,
+				57AE356A5BA64CE2BA46824A /* Views */,
+			);
+			path = GRBridge;
+			sourceTree = "<group>";
+		};
+		E22633EEB8A62F4F599B0C72 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C31B9FA78A9AC76E22CD0D17 /* CameraModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FB0620DF56FEE006FE6D331D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3F07E66E83DA0CE869614E63 /* GRBluetoothClient.swift */,
+				3C5498012AD53924C7657024 /* GRCameraHTTPClient.swift */,
+				AE5F9284D626EC3A3A2A8FED /* GRDebugLogger.swift */,
+				C92B73E94C42288214120856 /* GRWiFiConnector.swift */,
+				4CBAE226BA2F92E3E9796CCB /* PhotoLibrarySaver.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FCA233E1188234A122B3D95A = {
+			isa = PBXGroup;
+			children = (
+				C5E974CA77E638FBE86FFEDF /* GRBridge */,
+				9F2879450DF88EE5D48B203E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BB48D52109185E04BA5DDC6 /* GRBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A59DAA6B8DCDA21723454EB3 /* Build configuration list for PBXNativeTarget "GRBridge" */;
+			buildPhases = (
+				34E54B62C7B018118EB59AF2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GRBridge;
+			packageProductDependencies = (
+			);
+			productName = GRBridge;
+			productReference = 7CC6BD5BE18270DE3907D487 /* GRBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F76E7308D0CF433336FEBF30 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3BB48D52109185E04BA5DDC6 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2257E2711B8650615339983D /* Build configuration list for PBXProject "GRBridge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FCA233E1188234A122B3D95A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9F2879450DF88EE5D48B203E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BB48D52109185E04BA5DDC6 /* GRBridge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		34E54B62C7B018118EB59AF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21B77099FD9274576F2F62F7 /* BluetoothSectionView.swift in Sources */,
+				CF399492B54CC1D7B1ACFA7A /* CameraModels.swift in Sources */,
+				6CD6090E40140F25B104E4D2 /* CameraSessionModel.swift in Sources */,
+				D311BCB265DBC84274EAA754 /* ContentView.swift in Sources */,
+				08FCFC7A23AF3E8C3DE9DA89 /* GRBluetoothClient.swift in Sources */,
+				10E561B08C8C16FFEB703222 /* GRBridgeApp.swift in Sources */,
+				BB7D4C7AF4090BB7AEF61FF5 /* GRCameraHTTPClient.swift in Sources */,
+				09E11BD2C8DD08558FFEE65E /* GRDebugLogger.swift in Sources */,
+				8E949755E4BAFB58BF05501D /* GRWiFiConnector.swift in Sources */,
+				76946E8B0DBBED0DB19068D6 /* PhotoGridView.swift in Sources */,
+				6F0C7C80BA3B87B105A4CC2A /* PhotoLibrarySaver.swift in Sources */,
+				627159BB1676AD28309B9286 /* StatusHeaderView.swift in Sources */,
+				39B88E2B2D15E4B2F3625F65 /* WiFiSectionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		09BEA0F3B148F8989AFDF50F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GRBridge/GRBridge.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GDH97LZ935;
+				INFOPLIST_FILE = GRBridge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.shuhari.gr;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D8281B392F5ADF70E08B046 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GRBridge/GRBridge.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GDH97LZ935;
+				INFOPLIST_FILE = GRBridge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.shuhari.gr;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		90A6AA62A76AC0B73DD76D37 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		96A3577460807D26A98D3941 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2257E2711B8650615339983D /* Build configuration list for PBXProject "GRBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90A6AA62A76AC0B73DD76D37 /* Debug */,
+				96A3577460807D26A98D3941 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A59DAA6B8DCDA21723454EB3 /* Build configuration list for PBXNativeTarget "GRBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D8281B392F5ADF70E08B046 /* Debug */,
+				09BEA0F3B148F8989AFDF50F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F76E7308D0CF433336FEBF30 /* Project object */;
+}
