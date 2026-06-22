@@ -163,15 +163,17 @@ private struct PhotoThumbnailView: View {
     .aspectRatio(1, contentMode: .fit)
     .contentShape(Rectangle())
     .onAppear(perform: appearAction)
-    .onLongPressGesture {
-      guard !isBusy else {
-        return
+    .contextMenu {
+      Button {
+        saveAction()
+      } label: {
+        Label("Download", systemImage: "square.and.arrow.down")
       }
-      saveAction()
+      .disabled(isBusy)
     }
     .accessibilityLabel(photo.file)
     .accessibilityAddTraits(.isImage)
-    .accessibilityAction(named: "Save") {
+    .accessibilityAction(named: "Download") {
       guard !isBusy else {
         return
       }
